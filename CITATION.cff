@@ -1,0 +1,18 @@
+cff-version: 1.2.0
+message: "If you use this replication package or data pipeline, please cite it as below."
+title: "When Booklet Randomization Isn't Neutral: Differential Fatigue, Difficulty Ordering, and 3PL IRT Score Penalties in Brazil's ENEM (2018-2023)"
+type: software
+authors:
+  - given-names: "Raul Lima"
+    family-names: "Alves"
+version: "1.0.0"
+date-released: "2026-12-18"
+license: MIT
+keywords:
+  - item response theory
+  - 3PL model
+  - item position effects
+  - cognitive fatigue
+  - ENEM
+  - psychometrics
+  - educational measurement
