@@ -5,8 +5,10 @@ type: software
 authors:
   - given-names: "Raul Lima"
     family-names: "Alves"
+    orcid: "https://orcid.org/0000-0001-6478-0032"
+repository-code: "https://github.com/raullalves/enem-3pl-fatigue-bias"
 version: "1.0.0"
-date-released: "2026-12-18"
+date-released: "2026-12-19"
 license: MIT
 keywords:
   - item response theory
